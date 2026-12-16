@@ -24,4 +24,4 @@ I work hands-on with Claude and Claude Code for requirements analysis, documenta
 
 Based in Palma de Mallorca, Spain · EU citizen · Spanish and English
 
-[LinkedIn](https://www.linkedin.com/in/carborghi)
+[LinkedIn](https://www.linkedin.com/in/carlaborghi)
